@@ -1,6 +1,6 @@
 import { useEffect } from "react";
-import { MapPin } from "lucide-react";
 import { useAppStore } from "@/store/useAppStore";
+import { AppLogo } from "@/components/AppLogo";
 
 export const LoadingScreen = () => {
     const { setCurrentScreen } = useAppStore();
@@ -17,11 +17,8 @@ export const LoadingScreen = () => {
     return (
         // AppShell이 프레임과 배경/중앙 정렬을 제공하므로, 여기선 콘텐츠만
         <div className="flex flex-col items-center justify-center w-full h-full px-5 text-center" aria-busy="true" aria-live="polite">
-            <div className="flex items-center justify-center w-16 h-16 mx-auto mb-5 shadow-lg rounded-2xl bg-white/95 sm:h-20 sm:w-20">
-                <MapPin
-                    className="w-8 h-8 text-sky-500 sm:h-10 sm:w-10"
-                    aria-hidden="true"
-                />
+            <div className="mx-auto mb-5 rounded-3xl bg-white/15 p-2 shadow-lg ring-1 ring-white/25 backdrop-blur-sm">
+                <AppLogo variant="icon" size="lg" />
             </div>
 
             {/* 제목/설명 */}
