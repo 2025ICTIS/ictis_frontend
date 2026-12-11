@@ -2,6 +2,7 @@ import { useState } from "react";
 import { User, Lock, UserPlus, Eye, EyeOff } from "lucide-react";
 import { useAppStore } from "@/store/useAppStore";
 import { signup } from "@/features/auth/api.ts";
+import { AppLogo } from "@/components/AppLogo";
 
 export const SignupScreen = () => {
     const { setCurrentScreen, setUser } = useAppStore();
@@ -58,12 +59,12 @@ export const SignupScreen = () => {
         <div className="w-full h-full">
             <div className="flex h-full items-center justify-center p-4">
                 <div className="w-full">
-                    <div className="mb-6 text-center">
-                        <div className="mx-auto mb-4 flex h-16 w-16 items-center justify-center rounded-full bg-blue-500 shadow-lg">
-                            <UserPlus className="h-8 w-8 text-white" />
+                    <div className="mb-5 text-center">
+                        <div className="mx-auto mb-3 inline-flex items-center justify-center rounded-2xl bg-white/15 p-1.5 shadow-lg ring-1 ring-white/25 backdrop-blur-sm">
+                            <AppLogo variant="icon" size="md" />
                         </div>
                         <h2 className="text-2xl font-bold text-white">회원가입</h2>
-                        <p className="mt-2 text-sm text-white/80">정보를 입력해 계정을 생성하세요</p>
+                        <p className="mt-1.5 text-sm text-white/80">충남 탐험가 계정을 생성하세요</p>
                     </div>
 
                     <div className="rounded-2xl bg-white p-5 shadow-lg">

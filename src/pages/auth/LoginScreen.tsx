@@ -1,7 +1,8 @@
 import {useEffect, useState} from "react";
-import {LogIn, User, Lock, Eye, EyeOff, CheckCircle} from "lucide-react";
+import {User, Lock, Eye, EyeOff, CheckCircle} from "lucide-react";
 import { useAppStore } from "@/store/useAppStore";
 import { login as loginApi } from "@/features/auth/api";
+import { AppLogo } from "@/components/AppLogo";
 
 export const LoginScreen = () => {
     const { user, setUser, login: loginStore } = useAppStore();
@@ -83,11 +84,11 @@ export const LoginScreen = () => {
             <div className="flex h-full items-center justify-center p-4">
                 <div className="w-full">
                     <div className="mb-6 text-center">
-                        <div className="mx-auto mb-4 flex h-16 w-16 items-center justify-center rounded-full bg-white/20 shadow-lg">
-                            <LogIn className="h-8 w-8 text-white" />
+                        <div className="mx-auto mb-3 inline-flex items-center justify-center rounded-2xl bg-white/15 p-1.5 shadow-lg ring-1 ring-white/25 backdrop-blur-sm">
+                            <AppLogo variant="icon" size="md" />
                         </div>
                         <h2 className="text-2xl font-bold text-white">로그인</h2>
-                        <p className="mt-2 text-sm text-white/80">계정 정보를 입력하세요</p>
+                        <p className="mt-1.5 text-sm text-white/80">충남 탐험가 계정으로 로그인하세요</p>
                     </div>
 
                     <div className="rounded-2xl bg-white p-5 shadow-lg">
