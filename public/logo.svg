@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="12" y1="8" x2="116" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0EA5E9" />
+      <stop offset="55%" stop-color="#3B82F6" />
+      <stop offset="100%" stop-color="#4F46E5" />
+    </linearGradient>
+    <linearGradient id="starGrad" x1="52" y1="40" x2="76" y2="66" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FDE047" />
+      <stop offset="100%" stop-color="#F59E0B" />
+    </linearGradient>
+    <filter id="pinShadow" x="24" y="18" width="80" height="96" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#1E1B4B" flood-opacity="0.22" />
+    </filter>
+  </defs>
+
+  <!-- Rounded app badge -->
+  <rect x="6" y="6" width="116" height="116" rx="28" fill="url(#bgGrad)" />
+
+  <!-- Subtle stamp-tour dashed ring -->
+  <circle
+    cx="64"
+    cy="64"
+    r="47"
+    stroke="#FFFFFF"
+    stroke-opacity="0.24"
+    stroke-width="2"
+    stroke-dasharray="4 6"
+    stroke-linecap="round"
+  />
+
+  <!-- Soft highlight glow -->
+  <circle cx="38" cy="30" r="24" fill="#FFFFFF" fill-opacity="0.08" />
+
+  <!-- Explorer map pin silhouette -->
+  <g filter="url(#pinShadow)">
+    <path
+      d="M64 23C46.3269 23 32 37.103 32 54.5C32 74.2 54.55 96.45 61.55 102.9C62.94 104.18 65.06 104.18 66.45 102.9C73.45 96.45 96 74.2 96 54.5C96 37.103 81.6731 23 64 23Z"
+      fill="#FFFFFF"
+    />
+  </g>
+
+  <!-- Inner stamp ring inside pin -->
+  <circle cx="64" cy="54" r="19" fill="#EFF6FF" />
+
+  <!-- 4-point compass / hidden-gem discovery star -->
+  <path
+    d="M64 38.5L67.85 50.15L79.5 54L67.85 57.85L64 69.5L60.15 57.85L48.5 54L60.15 50.15L64 38.5Z"
+    fill="url(#starGrad)"
+  />
+  <circle cx="64" cy="54" r="3" fill="#FFFFFF" />
+
+  <!-- Small discovery sparkle -->
+  <path
+    d="M95 28L96.6 32.4L101 34L96.6 35.6L95 40L93.4 35.6L89 34L93.4 32.4L95 28Z"
+    fill="#FDE047"
+  />
+</svg>
