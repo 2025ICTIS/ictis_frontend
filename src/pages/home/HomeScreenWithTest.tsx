@@ -2,6 +2,7 @@ import {useMemo, useState} from "react";
 import {useAppStore} from "@/store/useAppStore";
 import {CheckCircle2} from "lucide-react";
 import {InfiniteStoreCarousel} from "@/components/InfiniteStoreCarousel";
+import {AppLogo} from "@/components/AppLogo";
 import {StoreDetail} from "@/pages/explore/StoreDetail";
 import {useNavigate} from "react-router-dom";
 
@@ -67,16 +68,21 @@ export const HomeScreenWithTest = () => {
                 paddingBottom: "calc(env(safe-area-inset-bottom) + 64px)",
             }}
         >
-            {/* 헤더: 지역/돋보기 제거 → “님 맞춤 추천”으로 교체 */}
-            <header className="px-5 py-4 shadow-sm bg-white">
-                <h1 className="text-xl font-extrabold tracking-tight text-gray-900">
-                    {user?.nickname ?? "회원"}님 맞춤 추천
-                </h1>
-                <p className="mt-1 text-sm text-gray-500">
-                    {user?.district
-                        ? `${user.district} 주변의 숨은 가게를 추천해드려요`
-                        : "소비 타입 결과를 바탕으로 추천 리스트를 만들었어요"}
-                </p>
+            {/* 헤더: 로고 + “님 맞춤 추천” */}
+            <header className="px-5 py-3.5 shadow-sm bg-white">
+                <div className="flex items-center gap-3">
+                    <AppLogo variant="icon" size="sm" />
+                    <div className="min-w-0">
+                        <h1 className="truncate text-lg font-extrabold tracking-tight text-gray-900">
+                            {user?.nickname ?? "회원"}님 맞춤 추천
+                        </h1>
+                        <p className="truncate text-xs text-gray-500">
+                            {user?.district
+                                ? `${user.district} 주변의 숨은 가게를 추천해드려요`
+                                : "소비 타입 결과를 바탕으로 추천 리스트를 만들었어요"}
+                        </p>
+                    </div>
+                </div>
             </header>
 
 

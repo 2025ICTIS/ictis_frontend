@@ -1,4 +1,5 @@
 import { useAppStore } from "@/store/useAppStore.ts";
+import { AppLogo } from "@/components/AppLogo";
 
 export const HomeScreenNoTest = () => {
   const { setCurrentScreen } = useAppStore();
@@ -7,11 +8,12 @@ export const HomeScreenNoTest = () => {
     // AppShell이 프레임/높이를 관리하므로, 여기선 꽉 채우고 스크롤을 완전히 차단
     <div className="w-full h-full flex flex-col overflow-hidden bg-white">
       {/* 헤더 (sticky 제거, 고정 높이) */}
-      <header className="px-5 py-4 shadow-sm bg-white">
+      <header className="px-5 py-3.5 shadow-sm bg-white">
         <div className="flex items-center justify-between">
-          <h1 className="text-xl font-bold tracking-tight text-gray-900">
-            맞춤 추천 받기
-          </h1>
+          <AppLogo variant="horizontal" size="sm" theme="dark" />
+          <span className="rounded-full bg-indigo-50 px-2.5 py-1 text-xs font-semibold text-indigo-600">
+            맞춤 추천
+          </span>
         </div>
       </header>
 
